@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Project runtime (no longer in project dir, but safe to keep)
+*.json
+
+# Runtime cache
+detail_pages_html/
+
+# IDE
+.idea/
+.vscode/
+*.swp
